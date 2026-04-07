@@ -1,0 +1,97 @@
+// Managed by OpenIris
+bot {
+	token ""
+	allowed-chat-id -1234567890123
+	vip-admin-id 12341234123
+}
+
+chat {
+	rules ""
+	welcome-msg ""
+	warn-limit 3
+	warn-action "mute"
+	warn-action-time "1д"
+	warn-default-time "1д"
+	invite-link ""
+	bot-msg-ttl 0
+}
+
+ranks {
+	rank 0 "👤 Участник"
+	rank 1 "🗡 Младший модератор"
+	rank 2 "🛡 Старший модератор"
+	rank 3 "⭐ Младший админ"
+	rank 4 "🌟 Старший админ"
+	rank 5 "👑 Создатель"
+}
+
+rp-commands {
+	command "казнить" "казнил"
+	command "обнять" "обнял"
+	command "поцеловать" "поцеловал"
+	command "погладить" "погладил"
+	command "убить" "убил"
+	command "ударить" "ударил"
+}
+
+gifts {
+	gift "айфон" 500 "📱"
+	gift "кольцо" 200 "💍"
+	gift "конфеты" 50 "🍬"
+	gift "цветы" 100 "💐"
+}
+
+command-settings {
+	command "ban" true 5
+	command "banlist" true 5
+	command "chat_info" true 0
+	command "chat_settings" true 5
+	command "clear_warns" true 5
+	command "clan_commands" true 0
+	command "club_commands" true 0
+	command "custom_rp_add" true 0
+	command "custom_rp_list" true 0
+	command "delete_message" true 5
+	command "demote_all" true 5
+	command "demote_me" true 5
+	command "description_set" true 0
+	command "description_view" true 0
+	command "divorce" true 0
+	command "farm" true 0
+	command "gift" true 0
+	command "help" true 0
+	command "info" true 0
+	command "kick" true 5
+	command "kicklist" true 5
+	command "marriages" true 0
+	command "marry" true 0
+	command "mute" true 5
+	command "mutelist" true 5
+	command "nickname_set" true 0
+	command "nickname_view" true 0
+	command "panel" true 5
+	command "ping" true 0
+	command "pin" true 5
+	command "profile_view" true 0
+	command "rank_set" true 5
+	command "remove_warn" true 5
+	command "rep_add" true 0
+	command "rep_remove" true 0
+	command "rep_top" true 0
+	command "return" true 5
+	command "rp_builtin" true 0
+	command "rp_custom" true 0
+	command "rules_set" true 5
+	command "rules_view" true 0
+	command "summon_mods" true 5
+	command "unban" true 5
+	command "unmute" true 5
+	command "vip_emoji_set" true 0
+	command "vip_manage" true 5
+	command "vip_status" true 0
+	command "warn" true 5
+	command "warnlist" true 5
+	command "welcome_set" true 5
+	command "who_admin" true 0
+	command "who_vip" true 0
+}
